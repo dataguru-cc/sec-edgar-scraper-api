@@ -70,70 +70,111 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "cik": "string",
-  "name": "string",
-  "url": "https://example.com/...",
-  "entity_type": "string",
+  "cik": "0000320193",
+  "name": "Apple Inc.",
+  "url": "https://www.sec.gov/edgar/browse/?CIK=320193",
+  "entity_type": "operating",
   "tickers": [
-    "string"
+    "AAPL"
   ],
   "exchanges": [
-    "string"
+    "Nasdaq"
   ],
-  "sic": "string",
-  "sic_description": "string",
-  "filer_category": "string",
-  "ein": "string",
-  "state_of_incorporation": "string",
-  "fiscal_year_end": "string",
-  "phone": "string",
-  "website": "string",
+  "sic": "3571",
+  "sic_description": "Electronic Computers",
+  "filer_category": "Large accelerated filer",
+  "ein": "942404110",
+  "state_of_incorporation": "CA",
+  "fiscal_year_end": "09-25",
+  "phone": "+1 555-0100",
+  "website": "",
   "business_address": {
-    "street1": "string",
-    "street2": "string",
-    "city": "string",
-    "state_or_country": "string",
-    "zip_code": "string"
+    "street1": "ONE APPLE PARK WAY",
+    "street2": "",
+    "city": "CUPERTINO",
+    "state_or_country": "CA",
+    "zip_code": "95014"
   },
   "mailing_address": {
-    "street1": "string",
-    "street2": "string",
-    "city": "string",
-    "state_or_country": "string",
-    "zip_code": "string"
+    "street1": "ONE APPLE PARK WAY",
+    "street2": "",
+    "city": "CUPERTINO",
+    "state_or_country": "CA",
+    "zip_code": "95014"
   },
   "former_names": [
     {
-      "name": "string",
-      "from": "string",
-      "to": "string"
+      "name": "APPLE INC",
+      "from": "2007-01-10",
+      "to": "2019-08-05"
+    },
+    {
+      "name": "APPLE COMPUTER INC",
+      "from": "1994-01-26",
+      "to": "2007-01-04"
+    },
+    {
+      "name": "APPLE COMPUTER INC/ FA",
+      "from": "1997-07-28",
+      "to": "1997-07-28"
     }
   ],
-  "form_types": [
-    "string"
-  ],
-  "total_filings": 0,
-  "returned_filings": 0,
+  "form_types": [],
+  "total_filings": 2289,
+  "returned_filings": 20,
   "filings": [
     {
-      "accession_number": "string",
-      "form": "string",
-      "filing_date": "2026-01-01T12:00:00Z",
-      "report_date": "2026-01-01T12:00:00Z",
-      "acceptance_datetime": "string",
-      "description": "string",
+      "accession_number": "0001140361-26-042798",
+      "form": "8-K",
+      "filing_date": "2026-11-09",
+      "report_date": "2026-11-05",
+      "acceptance_datetime": "2026-11-09T21:30:40.000Z",
+      "description": "",
       "items": [
-        "string"
+        "8.01",
+        "9.01"
       ],
-      "file_number": "string",
-      "size_bytes": 0,
-      "is_xbrl": false,
-      "primary_document": "string",
-      "document_url": "https://example.com/...",
-      "filing_index_url": "https://example.com/..."
+      "file_number": "001-36743",
+      "size_bytes": 1029343,
+      "is_xbrl": true,
+      "primary_document": "ef20085077_8k.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/0001140361-26-042798-index.htm"
+    },
+    {
+      "accession_number": "0000320193-26-000026",
+      "form": "10-K",
+      "filing_date": "2026-11-03",
+      "report_date": "2026-09-26",
+      "acceptance_datetime": "2026-11-03T13:05:15.000Z",
+      "description": "10-K",
+      "items": [],
+      "file_number": "001-36743",
+      "size_bytes": 10902198,
+      "is_xbrl": true,
+      "primary_document": "aapl-20260926.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.htm"
+    },
+    {
+      "accession_number": "0000320193-26-000024",
+      "form": "8-K",
+      "filing_date": "2026-11-02",
+      "report_date": "2026-11-02",
+      "acceptance_datetime": "2026-11-02T21:30:23.000Z",
+      "description": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "file_number": "001-36743",
+      "size_bytes": 420455,
+      "is_xbrl": true,
+      "primary_document": "aapl-20261102.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/0000320193-26-000024-index.htm"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -177,25 +218,46 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "apple",
+  "total_results": 231,
+  "returned_results": 20,
   "results": [
     {
-      "cik": "string",
-      "name": "string",
+      "cik": "0000320193",
+      "name": "Apple Inc.",
       "tickers": [
-        "string"
+        "AAPL"
       ],
       "exchanges": [
-        "string"
+        "Nasdaq"
       ],
-      "state": "string",
-      "url": "https://example.com/...",
-      "filings_url": "https://example.com/..."
+      "state": "",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=320193",
+      "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&owner=include"
+    },
+    {
+      "cik": "0001418121",
+      "name": "Apple Hospitality REIT, Inc.",
+      "tickers": [
+        "APLE"
+      ],
+      "exchanges": [
+        "NYSE"
+      ],
+      "state": "",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1418121",
+      "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001418121&owner=include"
+    },
+    {
+      "cik": "0000903042",
+      "name": "APPLEBAUM EUGENE",
+      "tickers": [],
+      "exchanges": [],
+      "state": "MI",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=903042",
+      "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000903042&owner=include"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
