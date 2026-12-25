@@ -2,14 +2,14 @@
 
 Scrape SEC EDGAR with a JSON API. This repo has working Python examples for DataGuru's SEC EDGAR scraper APIs: SEC EDGAR Company Filings and SEC EDGAR Company Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## SEC EDGAR APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [SEC EDGAR Company Filings](#sec-edgar-company-filings) | Get a company's SEC EDGAR profile and filings, including industry, state of incorporation, fiscal year end, addresses and former names, plus each filing's form type, dates, description and document links. | $0.0022 | [https://dataguru.cc/apis/secedgar-company-filings/](https://dataguru.cc/apis/secedgar-company-filings/) |
-| [SEC EDGAR Company Search](#sec-edgar-company-search) | Search SEC EDGAR by company name, person name or ticker and get matching filers with their CIK number, tickers, exchanges, state and EDGAR page links. | $0.0012 | [https://dataguru.cc/apis/secedgar-company-search/](https://dataguru.cc/apis/secedgar-company-search/) |
+| [SEC EDGAR Company Filings](#sec-edgar-company-filings) | Get a company's SEC EDGAR profile and filings, including industry, state of incorporation, fiscal year end, addresses and former names, plus each filing's form type, dates, description and document links. | $0.0006 | [https://dataguru.cc/apis/secedgar-company-filings/](https://dataguru.cc/apis/secedgar-company-filings/) |
+| [SEC EDGAR Company Search](#sec-edgar-company-search) | Search SEC EDGAR by company name, person name or ticker and get matching filers with their CIK number, tickers, exchanges, state and EDGAR page links. | $0.0006 | [https://dataguru.cc/apis/secedgar-company-search/](https://dataguru.cc/apis/secedgar-company-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a company's SEC EDGAR profile and filings, including industry, state of incorporation, fiscal year end, addresses and former names, plus each filing's form type, dates, description and document links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/secedgar/companies/filings`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/secedgar-company-filings/
 - Documentation: https://dataguru.cc/documentation/secedgar-company-filings/
@@ -193,7 +193,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search SEC EDGAR by company name, person name or ticker and get matching filers with their CIK number, tickers, exchanges, state and EDGAR page links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/secedgar/companies/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/secedgar-company-search/
 - Documentation: https://dataguru.cc/documentation/secedgar-company-search/
