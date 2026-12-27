@@ -45,7 +45,7 @@ Get a company's SEC EDGAR profile and filings, including industry, state of inco
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/secedgar/companies/filings`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/secedgar-company-filings/
 - Documentation: https://dataguru.cc/documentation/secedgar-company-filings/
 
@@ -194,7 +194,7 @@ Search SEC EDGAR by company name, person name or ticker and get matching filers 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/secedgar/companies/search`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/secedgar-company-search/
 - Documentation: https://dataguru.cc/documentation/secedgar-company-search/
 
